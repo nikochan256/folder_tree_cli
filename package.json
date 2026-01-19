@@ -1,0 +1,41 @@
+{
+  "name": "document-it-cli",
+  "version": "1.0.0",
+  "description": "A CLI tool to generate folder structure tree documentation just from typing folder-tree in your terminal",
+  "main": "dist/index.js",
+  "bin": {
+    "folder-tree": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "cli",
+    "folder",
+    "tree",
+    "structure",
+    "documentation",
+    "directory"
+  ],
+  "author": "Nikochan",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/document-it-cli.git"
+  }  
+}
